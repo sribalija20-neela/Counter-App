@@ -3,7 +3,7 @@ A clean, responsive single-page counter application built to demonstrate fundame
 and event handling using vanilla JavaScript, semantic HTML5, and centered CSS layouts.
 
 🌐 LIVE PROJECT LINK
-Test the live application and tracking mechanics here:👉 Launch Live Application
+Test the live application and tracking mechanics here:👉( https://sribalija20-neela.github.io/Counter-App/)
 
 🎯 PROJECT OBJECTIVE
 Fulfilled Dynamic DOM Manipulation: Captures button interactions and updates the visible interface instantly without a page reload.
