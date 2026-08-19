@@ -1,0 +1,64 @@
+/* Perfectly centering the counter card on the screen */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f7f7f7; /* Soft minimalist light background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Creating the clean white card layout */
+.counter-card {
+    background-color: #2e2e2e;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05); /* Elegant soft shadow */
+    text-align: center;
+    width: 320px;
+}
+
+h1 {
+    font-size: 22px;
+    color: #fafaf8; /* Deep slate dark text */
+    margin-bottom: 25px;
+}
+
+/* Designing the big prominent counter number */
+#counter-display {
+    font-size: 80px;
+    font-weight: bold;
+    color: #f0f1f3;
+    margin-bottom: 30px;
+}
+
+/* Aligning the buttons cleanly in a row */
+.button-wrapper {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+/* Standard sleek button styling */
+button {
+    flex: 1;
+    padding: 12px 0;
+    font-size: 14px;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+/* Distinct pastel utility colors for the actions */
+#btn-decrease { background-color: #fee2e2; color: #ef8205; }
+#btn-reset { background-color: #f1f5f9; color: #0018b5; }
+#btn-increase { background-color: #ccfbf1; color: #009100; }
+
+/* Subtle dark effect when your mouse hovers over buttons */
+button:hover {
+    filter: brightness(0.95);
+    transform: translateY(-1px); /* Slight lift animation */
+}
